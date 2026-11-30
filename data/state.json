@@ -1,7 +1,7 @@
 {
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "overall": {
-  "score": 58.1,
+  "score": 58.2,
   "band": "Normal"
  },
  "categories": {
@@ -21,7 +21,7 @@
   "curve_10y2y": "amber",
   "curve_10y3m": "amber",
   "real_yield_10y": "red",
-  "term_premium": "amber",
+  "term_premium": null,
   "fed_balance_sheet": "green",
   "move_index": "amber",
   "cpi_yoy": "amber",
@@ -45,7 +45,7 @@
   "sloos_tightening": "green",
   "cape": "red",
   "equity_risk_premium": "amber",
-  "vix": "red",
+  "vix": "amber",
   "vix_term": "red",
   "breadth_rsp_spy": "green",
   "spx_vs_200dma": "amber",
@@ -67,9 +67,7 @@
   "sahm_rule": [],
   "baa_spread": [],
   "vix": [],
-  "vix_term": [
-   "Near-term fear above longer-term fear"
-  ]
+  "vix_term": []
  },
  "regime": "reflation"
 }
