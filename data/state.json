@@ -1,7 +1,7 @@
 {
- "as_of": "2026-11-30",
+ "as_of": "2026-12-02",
  "overall": {
-  "score": 58.2,
+  "score": 56.9,
   "band": "Normal"
  },
  "categories": {
@@ -11,7 +11,7 @@
   "labour": "green",
   "credit": "green",
   "valuation": "amber",
-  "volatility": "amber",
+  "volatility": "green",
   "global": "green",
   "policy": "amber"
  },
@@ -21,7 +21,7 @@
   "curve_10y2y": "amber",
   "curve_10y3m": "amber",
   "real_yield_10y": "red",
-  "term_premium": null,
+  "term_premium": "green",
   "fed_balance_sheet": "green",
   "move_index": "amber",
   "cpi_yoy": "amber",
@@ -46,7 +46,7 @@
   "cape": "red",
   "equity_risk_premium": "amber",
   "vix": "amber",
-  "vix_term": "red",
+  "vix_term": "amber",
   "breadth_rsp_spy": "green",
   "spx_vs_200dma": "amber",
   "spx_drawdown": "amber",
