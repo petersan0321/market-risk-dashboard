@@ -31,9 +31,65 @@
    "treasury_auction"
   ],
   "warnings": [],
-  "as_of": "2026-12-02"
+  "as_of": "2026-12-03"
  },
  "news": [
+  {
+   "title": "Nvidia\u2019s chips helped train a Chinese satellite\u2019s AI. Then Iran used it to attack the U.S.",
+   "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+   "source": "CNBC",
+   "date": "2026-12-03",
+   "topic": "geopolitics"
+  },
+  {
+   "title": "Lockheed Martin unveils cheaper long-range strike missile as defense demand surges",
+   "url": "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html",
+   "source": "CNBC",
+   "date": "2026-12-03",
+   "topic": "geopolitics"
+  },
+  {
+   "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+   "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+   "source": "CNBC",
+   "date": "2026-12-03",
+   "topic": "earnings"
+  },
+  {
+   "title": "We\u2019re cutting our Salesforce price target after good, but not perfect guidance",
+   "url": "https://www.cnbc.com/investingclub/2026/12/02/were-cutting-our-salesforce-price-target-after-good-but-not-perfect-guidance.html",
+   "source": "CNBC",
+   "date": "2026-12-03",
+   "topic": "earnings"
+  },
+  {
+   "title": "Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms",
+   "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+   "source": "CNBC",
+   "date": "2026-12-03",
+   "topic": "jobs_economy"
+  },
+  {
+   "title": "Nvidia\u2019s boardroom drama heads to the Senate. This time, the cameras are on.",
+   "url": "https://www.marketwatch.com/story/nvidias-boardroom-drama-heads-to-the-senate-this-time-the-cameras-are-on-7c3e6fbb?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-03",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "Snowflake\u2019s stock pops as blowout sales forecast outweighs earnings miss",
+   "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-03",
+   "topic": "earnings"
+  },
+  {
+   "title": "Why Salesforce\u2019s stock is falling hard in the wake of earnings",
+   "url": "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-03",
+   "topic": "earnings"
+  },
   {
    "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
    "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
@@ -68,6 +124,41 @@
    "source": "New York Times",
    "date": "2026-12-02",
    "topic": "elections_politics"
+  },
+  {
+   "title": "Snowflake pops 10% on Q3 revenue beat, strong forecast",
+   "url": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html",
+   "source": "CNBC",
+   "date": "2026-12-02",
+   "topic": "earnings"
+  },
+  {
+   "title": "Lutnick says he\u2019s OK with public Senate hearing on Dec. 17: \u2018I have nothing to hide\u2019",
+   "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+   "source": "CNBC",
+   "date": "2026-12-02",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
+   "url": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
+   "source": "CNBC",
+   "date": "2026-12-02",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "Private companies added 76,000 jobs in November, close to expectations",
+   "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+   "source": "CNBC Economy",
+   "date": "2026-12-02",
+   "topic": "jobs_economy"
+  },
+  {
+   "title": "More Jobs and Fewer Immigrants Are Reshaping the Labor Market",
+   "url": "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html",
+   "source": "New York Times",
+   "date": "2026-12-02",
+   "topic": "jobs_economy"
   },
   {
    "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
@@ -131,90 +222,6 @@
    "source": "New York Times",
    "date": "2026-12-01",
    "topic": "elections_politics"
-  },
-  {
-   "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
-   "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
-   "source": "CNBC",
-   "date": "2026-11-30",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
-   "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
-   "source": "CNBC",
-   "date": "2026-11-30",
-   "topic": "trade_tariffs"
-  },
-  {
-   "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
-   "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
-   "source": "CNBC",
-   "date": "2026-11-30",
-   "topic": "energy"
-  },
-  {
-   "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
-   "url": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
-   "source": "CNBC",
-   "date": "2026-11-30",
-   "topic": "banking_credit"
-  },
-  {
-   "title": "Obamacare subsidies could return in 2027 as Democrats take Congress",
-   "url": "https://www.cnbc.com/2026/11/30/obamacare-aca-subsidies-democrats-trump-republicans-2027.html",
-   "source": "CNBC",
-   "date": "2026-11-30",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I\u2019m buying it into next week\u2019s earnings",
-   "url": "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html",
-   "source": "CNBC",
-   "date": "2026-11-30",
-   "topic": "earnings"
-  },
-  {
-   "title": "U.S. crude oil posts biggest monthly loss since March 2020",
-   "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
-   "source": "CNBC",
-   "date": "2026-11-30",
-   "topic": "energy"
-  },
-  {
-   "title": "India\u2019s economy expands 7.9%, making room for a central bank rate hike",
-   "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
-   "source": "CNBC",
-   "date": "2026-11-30",
-   "topic": "fed_rates"
-  },
-  {
-   "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-   "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-   "source": "CNBC Economy",
-   "date": "2026-11-30",
-   "topic": "fed_rates"
-  },
-  {
-   "title": "Clearing out my parents\u2019 house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-   "url": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-11-30",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "What Black Friday spending surge says about the state of the U.S. economy",
-   "url": "https://www.npr.org/2026/11/30/nx-s1-6055662/what-black-friday-spending-surge-says-about-the-state-of-the-u-s-economy",
-   "source": "NPR",
-   "date": "2026-11-30",
-   "topic": "jobs_economy"
-  },
-  {
-   "title": "Unions Put Health Care Atop Wish List for Democrats in Congress",
-   "url": "https://www.nytimes.com/2026/11/30/business/economy/unions-midterms-health-care.html",
-   "source": "New York Times",
-   "date": "2026-11-30",
-   "topic": "elections_politics"
   }
  ],
  "cycle": [
@@ -224,7 +231,7 @@
    "years": 19,
    "stocks_median": 0.09061946902654872,
    "stocks_down_years": 7,
-   "bonds_median": 0.030572726814806273,
+   "bonds_median": 0.03057353133815799,
    "bond_years": 16,
    "current": false
   },
@@ -234,7 +241,7 @@
    "years": 19,
    "stocks_median": 0.010620399579390094,
    "stocks_down_years": 8,
-   "bonds_median": 0.05998457462861784,
+   "bonds_median": 0.05998599642667557,
    "bond_years": 15,
    "current": true
   },
@@ -254,7 +261,7 @@
    "years": 19,
    "stocks_median": 0.11779554059739161,
    "stocks_down_years": 3,
-   "bonds_median": 0.038214484802996496,
+   "bonds_median": 0.038214484802996385,
    "bond_years": 16,
    "current": false
   }

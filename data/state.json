@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "overall": {
-  "score": 56.9,
+  "score": 57.5,
   "band": "Normal"
  },
  "categories": {
@@ -45,7 +45,7 @@
   "sloos_tightening": "green",
   "cape": "red",
   "equity_risk_premium": "amber",
-  "vix": "amber",
+  "vix": "green",
   "vix_term": "amber",
   "breadth_rsp_spy": "green",
   "spx_vs_200dma": "amber",
@@ -59,7 +59,7 @@
   "geopolitical_risk": "red",
   "deficit_gdp": "amber",
   "auction_demand": "green",
-  "fed_path": "green"
+  "fed_path": "amber"
  },
  "rules": {
   "curve_10y2y": [],
