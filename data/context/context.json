@@ -31,9 +31,128 @@
    "treasury_auction"
   ],
   "warnings": [],
-  "as_of": "2026-12-03"
+  "as_of": "2026-12-04"
  },
  "news": [
+  {
+   "title": "Trump says he \u2018saw nothing criminal\u2019 in Huang\u2019s testimony, wants Congress to wrap hearings",
+   "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+   "source": "CNBC",
+   "date": "2026-12-04",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+   "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+   "source": "CNBC",
+   "date": "2026-12-04",
+   "topic": "fed_rates"
+  },
+  {
+   "title": "Potential government shutdown could derail holiday travel",
+   "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+   "source": "CNBC",
+   "date": "2026-12-04",
+   "topic": "fiscal_debt"
+  },
+  {
+   "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+   "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+   "source": "CNBC",
+   "date": "2026-12-04",
+   "topic": "banking_credit"
+  },
+  {
+   "title": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
+   "url": "https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html",
+   "source": "CNBC",
+   "date": "2026-12-04",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "Bitcoin sell-off tests Trump Media\u2019s new $200 million loan",
+   "url": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
+   "source": "CNBC",
+   "date": "2026-12-04",
+   "topic": "banking_credit"
+  },
+  {
+   "title": "Brian Sullivan: Why oil could fall to $60 a barrel next year",
+   "url": "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html",
+   "source": "CNBC",
+   "date": "2026-12-04",
+   "topic": "energy"
+  },
+  {
+   "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+   "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+   "source": "CNBC",
+   "date": "2026-12-04",
+   "topic": "earnings"
+  },
+  {
+   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+   "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+   "source": "CNBC",
+   "date": "2026-12-04",
+   "topic": "fed_rates"
+  },
+  {
+   "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+   "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "source": "CNBC Economy",
+   "date": "2026-12-04",
+   "topic": "fed_rates"
+  },
+  {
+   "title": "India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+   "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+   "source": "CNBC Economy",
+   "date": "2026-12-04",
+   "topic": "inflation"
+  },
+  {
+   "title": "Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms",
+   "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+   "source": "CNBC Economy",
+   "date": "2026-12-04",
+   "topic": "jobs_economy"
+  },
+  {
+   "title": "Treasury yields are falling Friday, but don\u2019t blame the ugly jobs report",
+   "url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-04",
+   "topic": "fed_rates"
+  },
+  {
+   "title": "How a Falling Unemployment Rate Squares With a Drop in Hiring",
+   "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html",
+   "source": "New York Times",
+   "date": "2026-12-04",
+   "topic": "jobs_economy"
+  },
+  {
+   "title": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring",
+   "url": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
+   "source": "New York Times",
+   "date": "2026-12-04",
+   "topic": "jobs_economy"
+  },
+  {
+   "title": "Despite Lackluster Job Gains, Fed Remains Focused on Inflation",
+   "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html",
+   "source": "New York Times",
+   "date": "2026-12-04",
+   "topic": "fed_rates"
+  },
+  {
+   "title": "More Jobs and Fewer Immigrants Are Reshaping the Labor Market",
+   "url": "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html",
+   "source": "New York Times",
+   "date": "2026-12-04",
+   "topic": "jobs_economy"
+  },
   {
    "title": "Nvidia\u2019s chips helped train a Chinese satellite\u2019s AI. Then Iran used it to attack the U.S.",
    "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
@@ -89,6 +208,27 @@
    "source": "MarketWatch",
    "date": "2026-12-03",
    "topic": "earnings"
+  },
+  {
+   "title": "\u2018You sold out your country\u2019: Six takeaways from the Nvidia CEO\u2019s Senate hearing",
+   "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+   "source": "CNBC",
+   "date": "2026-12-03",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "The big November jobs report will be released Friday. Here's what to expect",
+   "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+   "source": "CNBC Economy",
+   "date": "2026-12-03",
+   "topic": "jobs_economy"
+  },
+  {
+   "title": "The Most Glaring Contradiction in Jensen Huang\u2019s Interview With Congress",
+   "url": "https://www.nytimes.com/2026/12/02/business/economy/jensen-huang-testimony-contradiction.html",
+   "source": "New York Times",
+   "date": "2026-12-03",
+   "topic": "elections_politics"
   },
   {
    "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
@@ -159,69 +299,6 @@
    "source": "New York Times",
    "date": "2026-12-02",
    "topic": "jobs_economy"
-  },
-  {
-   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-   "source": "Federal Reserve",
-   "date": "2026-12-01",
-   "topic": "fed_rates"
-  },
-  {
-   "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
-   "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
-   "source": "CNBC",
-   "date": "2026-12-01",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "Trump\u2019s immigration crackdown is slowing the economy and shrinking the population, report says",
-   "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
-   "source": "CNBC",
-   "date": "2026-12-01",
-   "topic": "jobs_economy"
-  },
-  {
-   "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
-   "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
-   "source": "CNBC",
-   "date": "2026-12-01",
-   "topic": "earnings"
-  },
-  {
-   "title": "Salesforce options are doing something unusual ahead of earnings",
-   "url": "https://www.cnbc.com/2026/12/01/salesforce-options-are-doing-something-unusual-ahead-of-earnings.html",
-   "source": "CNBC",
-   "date": "2026-12-01",
-   "topic": "earnings"
-  },
-  {
-   "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
-   "url": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
-   "source": "CNBC",
-   "date": "2026-12-01",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
-   "url": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
-   "source": "CNBC",
-   "date": "2026-12-01",
-   "topic": "inflation"
-  },
-  {
-   "title": "Euro zone inflation eases from three-year high \u2014 but rate hike still looms",
-   "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-   "source": "CNBC Economy",
-   "date": "2026-12-01",
-   "topic": "fed_rates"
-  },
-  {
-   "title": "Senate Republicans Advance Trump Ally for Federal Watchdog Role at G.A.O.",
-   "url": "https://www.nytimes.com/2026/12/01/us/politics/senate-republicans-trump-ally-gao.html",
-   "source": "New York Times",
-   "date": "2026-12-01",
-   "topic": "elections_politics"
   }
  ],
  "cycle": [
@@ -231,7 +308,7 @@
    "years": 19,
    "stocks_median": 0.09061946902654872,
    "stocks_down_years": 7,
-   "bonds_median": 0.03057353133815799,
+   "bonds_median": 0.030573531338158766,
    "bond_years": 16,
    "current": false
   },
@@ -241,7 +318,7 @@
    "years": 19,
    "stocks_median": 0.010620399579390094,
    "stocks_down_years": 8,
-   "bonds_median": 0.05998599642667557,
+   "bonds_median": 0.05998599642667579,
    "bond_years": 15,
    "current": true
   },
@@ -261,7 +338,7 @@
    "years": 19,
    "stocks_median": 0.11779554059739161,
    "stocks_down_years": 3,
-   "bonds_median": 0.038214484802996385,
+   "bonds_median": 0.03821448480299605,
    "bond_years": 16,
    "current": false
   }
