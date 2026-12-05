@@ -31,9 +31,51 @@
    "treasury_auction"
   ],
   "warnings": [],
-  "as_of": "2026-12-04"
+  "as_of": "2026-12-05"
  },
  "news": [
+  {
+   "title": "Nvidia CEO Huang told House lawmakers he couldn\u2019t recall key details about Megaspeed, closed-hearing transcripts show",
+   "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+   "source": "CNBC",
+   "date": "2026-12-05",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "Trump names Michael Waltz as White House press secretary",
+   "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+   "source": "CNBC",
+   "date": "2026-12-05",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "AI is changing the labor market \u2014 even if it\u2019s not killing jobs",
+   "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+   "source": "CNBC",
+   "date": "2026-12-05",
+   "topic": "jobs_economy"
+  },
+  {
+   "title": "I bought an abandoned house for $12,000 in rural Japan: I \u2018found a place and a feeling I didn\u2019t want to leave\u2019",
+   "url": "https://www.cnbc.com/make-it/2026/12/05/rural-japan-akiya-house-kira-bella.html",
+   "source": "CNBC",
+   "date": "2026-12-05",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "How new student loan limits could upend a growing healthcare profession",
+   "url": "https://www.cnbc.com/2026/12/05/student-loan-limits-physician-assistants.html",
+   "source": "CNBC",
+   "date": "2026-12-05",
+   "topic": "banking_credit"
+  },
+  {
+   "title": "Jensen Huang\u2019s Senate performance was revealing \u2014 but not because of his answers",
+   "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-05",
+   "topic": "elections_politics"
+  },
   {
    "title": "Trump says he \u2018saw nothing criminal\u2019 in Huang\u2019s testimony, wants Congress to wrap hearings",
    "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
@@ -154,6 +196,20 @@
    "topic": "jobs_economy"
   },
   {
+   "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+   "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+   "source": "CNBC",
+   "date": "2026-12-04",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "U.S. job growth stalls in November with loss of 6,000 jobs",
+   "url": "https://www.npr.org/2026/12/04/nx-s1-6064911/u-s-job-growth-stalls-in-november-with-loss-of-6-000-jobs",
+   "source": "NPR",
+   "date": "2026-12-04",
+   "topic": "jobs_economy"
+  },
+  {
    "title": "Nvidia\u2019s chips helped train a Chinese satellite\u2019s AI. Then Iran used it to attack the U.S.",
    "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
    "source": "CNBC",
@@ -229,76 +285,6 @@
    "source": "New York Times",
    "date": "2026-12-03",
    "topic": "elections_politics"
-  },
-  {
-   "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
-   "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
-   "source": "CNBC",
-   "date": "2026-12-02",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "Senate banking chair \u2018prepared to compel\u2019 Lutnick to testify on Nvidia after he backs out",
-   "url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
-   "source": "CNBC",
-   "date": "2026-12-02",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
-   "url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html",
-   "source": "CNBC",
-   "date": "2026-12-02",
-   "topic": "earnings"
-  },
-  {
-   "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
-   "url": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-02",
-   "topic": "fed_rates"
-  },
-  {
-   "title": "White House Confirms Lutnick Will Testify, Reversing Earlier Refusal",
-   "url": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
-   "source": "New York Times",
-   "date": "2026-12-02",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "Snowflake pops 10% on Q3 revenue beat, strong forecast",
-   "url": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html",
-   "source": "CNBC",
-   "date": "2026-12-02",
-   "topic": "earnings"
-  },
-  {
-   "title": "Lutnick says he\u2019s OK with public Senate hearing on Dec. 17: \u2018I have nothing to hide\u2019",
-   "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
-   "source": "CNBC",
-   "date": "2026-12-02",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
-   "url": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
-   "source": "CNBC",
-   "date": "2026-12-02",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "Private companies added 76,000 jobs in November, close to expectations",
-   "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
-   "source": "CNBC Economy",
-   "date": "2026-12-02",
-   "topic": "jobs_economy"
-  },
-  {
-   "title": "More Jobs and Fewer Immigrants Are Reshaping the Labor Market",
-   "url": "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html",
-   "source": "New York Times",
-   "date": "2026-12-02",
-   "topic": "jobs_economy"
   }
  ],
  "cycle": [
@@ -308,7 +294,7 @@
    "years": 19,
    "stocks_median": 0.09061946902654872,
    "stocks_down_years": 7,
-   "bonds_median": 0.030573531338158766,
+   "bonds_median": 0.03057272681480605,
    "bond_years": 16,
    "current": false
   },
@@ -318,7 +304,7 @@
    "years": 19,
    "stocks_median": 0.010620399579390094,
    "stocks_down_years": 8,
-   "bonds_median": 0.05998599642667579,
+   "bonds_median": 0.05998599642667446,
    "bond_years": 15,
    "current": true
   },
@@ -338,7 +324,7 @@
    "years": 19,
    "stocks_median": 0.11779554059739161,
    "stocks_down_years": 3,
-   "bonds_median": 0.03821448480299605,
+   "bonds_median": 0.038214484802996496,
    "bond_years": 16,
    "current": false
   }

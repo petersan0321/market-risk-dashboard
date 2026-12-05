@@ -117,5 +117,19 @@
   "source": "New York Times",
   "date": "2026-12-04",
   "topic": "jobs_economy"
+ },
+ {
+  "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+  "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+  "source": "CNBC",
+  "date": "2026-12-04",
+  "topic": "elections_politics"
+ },
+ {
+  "title": "U.S. job growth stalls in November with loss of 6,000 jobs",
+  "url": "https://www.npr.org/2026/12/04/nx-s1-6064911/u-s-job-growth-stalls-in-november-with-loss-of-6-000-jobs",
+  "source": "NPR",
+  "date": "2026-12-04",
+  "topic": "jobs_economy"
  }
 ]
