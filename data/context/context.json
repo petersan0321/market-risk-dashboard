@@ -31,9 +31,44 @@
    "treasury_auction"
   ],
   "warnings": [],
-  "as_of": "2026-12-05"
+  "as_of": "2026-12-06"
  },
  "news": [
+  {
+   "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
+   "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
+   "source": "CNBC",
+   "date": "2026-12-06",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "AI is changing the labor market \u2014 even if it\u2019s not killing jobs",
+   "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+   "source": "CNBC",
+   "date": "2026-12-06",
+   "topic": "jobs_economy"
+  },
+  {
+   "title": "First student loan bills are coming due for recent college grads. Here are 5 steps to prepare",
+   "url": "https://www.cnbc.com/2026/12/06/student-loan-repayment-new-graduates.html",
+   "source": "CNBC",
+   "date": "2026-12-06",
+   "topic": "banking_credit"
+  },
+  {
+   "title": "Jensen Huang\u2019s Senate performance was revealing \u2014 but not because of his answers",
+   "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-06",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
+   "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-06",
+   "topic": "fed_rates"
+  },
   {
    "title": "Nvidia CEO Huang told House lawmakers he couldn\u2019t recall key details about Megaspeed, closed-hearing transcripts show",
    "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
@@ -208,83 +243,6 @@
    "source": "NPR",
    "date": "2026-12-04",
    "topic": "jobs_economy"
-  },
-  {
-   "title": "Nvidia\u2019s chips helped train a Chinese satellite\u2019s AI. Then Iran used it to attack the U.S.",
-   "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-   "source": "CNBC",
-   "date": "2026-12-03",
-   "topic": "geopolitics"
-  },
-  {
-   "title": "Lockheed Martin unveils cheaper long-range strike missile as defense demand surges",
-   "url": "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html",
-   "source": "CNBC",
-   "date": "2026-12-03",
-   "topic": "geopolitics"
-  },
-  {
-   "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-   "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
-   "source": "CNBC",
-   "date": "2026-12-03",
-   "topic": "earnings"
-  },
-  {
-   "title": "We\u2019re cutting our Salesforce price target after good, but not perfect guidance",
-   "url": "https://www.cnbc.com/investingclub/2026/12/02/were-cutting-our-salesforce-price-target-after-good-but-not-perfect-guidance.html",
-   "source": "CNBC",
-   "date": "2026-12-03",
-   "topic": "earnings"
-  },
-  {
-   "title": "Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms",
-   "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
-   "source": "CNBC",
-   "date": "2026-12-03",
-   "topic": "jobs_economy"
-  },
-  {
-   "title": "Nvidia\u2019s boardroom drama heads to the Senate. This time, the cameras are on.",
-   "url": "https://www.marketwatch.com/story/nvidias-boardroom-drama-heads-to-the-senate-this-time-the-cameras-are-on-7c3e6fbb?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-03",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "Snowflake\u2019s stock pops as blowout sales forecast outweighs earnings miss",
-   "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-03",
-   "topic": "earnings"
-  },
-  {
-   "title": "Why Salesforce\u2019s stock is falling hard in the wake of earnings",
-   "url": "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-03",
-   "topic": "earnings"
-  },
-  {
-   "title": "\u2018You sold out your country\u2019: Six takeaways from the Nvidia CEO\u2019s Senate hearing",
-   "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
-   "source": "CNBC",
-   "date": "2026-12-03",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "The big November jobs report will be released Friday. Here's what to expect",
-   "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-   "source": "CNBC Economy",
-   "date": "2026-12-03",
-   "topic": "jobs_economy"
-  },
-  {
-   "title": "The Most Glaring Contradiction in Jensen Huang\u2019s Interview With Congress",
-   "url": "https://www.nytimes.com/2026/12/02/business/economy/jensen-huang-testimony-contradiction.html",
-   "source": "New York Times",
-   "date": "2026-12-03",
-   "topic": "elections_politics"
   }
  ],
  "cycle": [
@@ -294,7 +252,7 @@
    "years": 19,
    "stocks_median": 0.09061946902654872,
    "stocks_down_years": 7,
-   "bonds_median": 0.03057272681480605,
+   "bonds_median": 0.030572726814806273,
    "bond_years": 16,
    "current": false
   },
@@ -304,7 +262,7 @@
    "years": 19,
    "stocks_median": 0.010620399579390094,
    "stocks_down_years": 8,
-   "bonds_median": 0.05998599642667446,
+   "bonds_median": 0.059985996426674904,
    "bond_years": 15,
    "current": true
   },
@@ -324,7 +282,7 @@
    "years": 19,
    "stocks_median": 0.11779554059739161,
    "stocks_down_years": 3,
-   "bonds_median": 0.038214484802996496,
+   "bonds_median": 0.038214484802995385,
    "bond_years": 16,
    "current": false
   }
