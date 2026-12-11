@@ -22,13 +22,19 @@
    "jobs",
    "pce",
    "gdp",
-   "retail_sales",
-   "treasury_auction"
+   "retail_sales"
   ],
   "warnings": [],
-  "as_of": "2026-12-10"
+  "as_of": "2026-12-11"
  },
  "news": [
+  {
+   "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+   "url": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
+   "source": "CNBC",
+   "date": "2026-12-11",
+   "topic": "elections_politics"
+  },
   {
    "title": "Senate stumbles on funding proposal, as shutdown looms",
    "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
@@ -63,6 +69,139 @@
    "source": "New York Times",
    "date": "2026-12-10",
    "topic": "fed_rates"
+  },
+  {
+   "title": "Here's the inflation breakdown for November 2026 \u2014 in one chart",
+   "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
+   "source": "CNBC",
+   "date": "2026-12-10",
+   "topic": "inflation"
+  },
+  {
+   "title": "Trump says Fed Chairman Warsh \u2018doesn\u2019t want to take on the board\u2019",
+   "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
+   "source": "CNBC",
+   "date": "2026-12-10",
+   "topic": "fed_rates"
+  },
+  {
+   "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
+   "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+   "source": "CNBC",
+   "date": "2026-12-10",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+   "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+   "source": "CNBC",
+   "date": "2026-12-10",
+   "topic": "fiscal_debt"
+  },
+  {
+   "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+   "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "source": "CNBC",
+   "date": "2026-12-10",
+   "topic": "inflation"
+  },
+  {
+   "title": "Trump wants the world\u2019s lowest interest rates. Here\u2019s how Switzerland is staying at zero",
+   "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
+   "source": "CNBC",
+   "date": "2026-12-10",
+   "topic": "fed_rates"
+  },
+  {
+   "title": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
+   "url": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
+   "source": "CNBC",
+   "date": "2026-12-10",
+   "topic": "jobs_economy"
+  },
+  {
+   "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+   "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+   "source": "CNBC",
+   "date": "2026-12-10",
+   "topic": "fed_rates"
+  },
+  {
+   "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
+   "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
+   "source": "CNBC Economy",
+   "date": "2026-12-10",
+   "topic": "jobs_economy"
+  },
+  {
+   "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+   "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+   "source": "CNBC Economy",
+   "date": "2026-12-10",
+   "topic": "jobs_economy"
+  },
+  {
+   "title": "Costco says it\u2019s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+   "url": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-10",
+   "topic": "trade_tariffs"
+  },
+  {
+   "title": "Clearing out my parents\u2019 house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+   "url": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-10",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
+   "url": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-10",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+   "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-10",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+   "url": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-10",
+   "topic": "fed_rates"
+  },
+  {
+   "title": "Inflation stays high at 3.7% in November even as gas prices fall",
+   "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
+   "source": "NPR",
+   "date": "2026-12-10",
+   "topic": "inflation"
+  },
+  {
+   "title": "State Unemployment Benefits Systems Are Hit in Cyberattack",
+   "url": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html",
+   "source": "New York Times",
+   "date": "2026-12-10",
+   "topic": "jobs_economy"
+  },
+  {
+   "title": "Inflation Eased in November, but Price Increases Remain Widespread",
+   "url": "https://www.nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html",
+   "source": "New York Times",
+   "date": "2026-12-10",
+   "topic": "inflation"
+  },
+  {
+   "title": "Tools to Measure the Economy Are Getting an Upgrade",
+   "url": "https://www.nytimes.com/2026/12/10/business/economy/economic-data-modernize.html",
+   "source": "New York Times",
+   "date": "2026-12-10",
+   "topic": "jobs_economy"
   },
   {
    "title": "Federal Reserve issues FOMC statement",
@@ -161,90 +300,6 @@
    "source": "New York Times",
    "date": "2026-12-09",
    "topic": "fiscal_debt"
-  },
-  {
-   "title": "Congress scrambles to avoid government shutdown looming days away",
-   "url": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
-   "source": "CNBC",
-   "date": "2026-12-08",
-   "topic": "fiscal_debt"
-  },
-  {
-   "title": "Peterson: Why this could be the last boring Fed meeting",
-   "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-   "source": "CNBC",
-   "date": "2026-12-08",
-   "topic": "fed_rates"
-  },
-  {
-   "title": "White House communications director Steven Cheung to step down",
-   "url": "https://www.cnbc.com/2026/12/08/steven-cheung-trump-white-house.html",
-   "source": "CNBC",
-   "date": "2026-12-08",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
-   "url": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
-   "source": "CNBC",
-   "date": "2026-12-08",
-   "topic": "geopolitics"
-  },
-  {
-   "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-   "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-   "source": "CNBC",
-   "date": "2026-12-08",
-   "topic": "fed_rates"
-  },
-  {
-   "title": "Congress eyes first farm bill passage since 2018",
-   "url": "https://www.cnbc.com/2026/12/08/farm-bill-congress-groceries-ethanol.html",
-   "source": "CNBC",
-   "date": "2026-12-08",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "\u2018Take your 5%\u2019: Why the market may keep moving into bonds through the Fed's next rate hike",
-   "url": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html",
-   "source": "CNBC",
-   "date": "2026-12-08",
-   "topic": "fed_rates"
-  },
-  {
-   "title": "Has inflation peaked? This bond giant says yes.",
-   "url": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-08",
-   "topic": "inflation"
-  },
-  {
-   "title": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-   "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-08",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "Trump failed to stop rising trade deficits \u2014 but there\u2019s a big silver lining for the U.S. economy",
-   "url": "https://www.marketwatch.com/story/trump-failed-to-stop-rising-trade-deficits-but-theres-a-big-silver-lining-for-the-u-s-economy-91b0938a?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-08",
-   "topic": "jobs_economy"
-  },
-  {
-   "title": "Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?",
-   "url": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline",
-   "source": "NPR",
-   "date": "2026-12-08",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "U.S. Trade Deficit Spikes in October, Defying Trump\u2019s Goals",
-   "url": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
-   "source": "New York Times",
-   "date": "2026-12-08",
-   "topic": "fiscal_debt"
   }
  ],
  "cycle": [
@@ -254,7 +309,7 @@
    "years": 19,
    "stocks_median": 0.09061946902654872,
    "stocks_down_years": 7,
-   "bonds_median": 0.030573531338158544,
+   "bonds_median": 0.030573058569955402,
    "bond_years": 16,
    "current": false
   },
@@ -264,7 +319,7 @@
    "years": 19,
    "stocks_median": 0.010620399579390094,
    "stocks_down_years": 8,
-   "bonds_median": 0.05998599642667535,
+   "bonds_median": 0.05998530049186712,
    "bond_years": 15,
    "current": true
   },
@@ -284,7 +339,7 @@
    "years": 19,
    "stocks_median": 0.11779554059739161,
    "stocks_down_years": 3,
-   "bonds_median": 0.038214484802995496,
+   "bonds_median": 0.038214196982707116,
    "bond_years": 16,
    "current": false
   }
