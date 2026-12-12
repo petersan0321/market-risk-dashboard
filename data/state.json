@@ -1,7 +1,7 @@
 {
  "as_of": "2026-12-11",
  "overall": {
-  "score": 59.4,
+  "score": 59.1,
   "band": "Normal"
  },
  "categories": {
@@ -13,7 +13,7 @@
   "valuation": "amber",
   "volatility": "amber",
   "global": "green",
-  "policy": "red"
+  "policy": "amber"
  },
  "indicators": {
   "fed_funds_chg": "green",
@@ -59,7 +59,7 @@
   "geopolitical_risk": "red",
   "deficit_gdp": "amber",
   "auction_demand": null,
-  "fed_path": "amber"
+  "fed_path": "green"
  },
  "rules": {
   "curve_10y2y": [],

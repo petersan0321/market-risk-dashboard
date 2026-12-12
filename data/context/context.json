@@ -25,15 +25,92 @@
    "retail_sales"
   ],
   "warnings": [],
-  "as_of": "2026-12-11"
+  "as_of": "2026-12-12"
  },
  "news": [
+  {
+   "title": "Senate passes funding bill, averting government shutdown with hours to spare",
+   "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+   "source": "CNBC",
+   "date": "2026-12-12",
+   "topic": "fiscal_debt"
+  },
+  {
+   "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
+   "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-12",
+   "topic": "elections_politics"
+  },
   {
    "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
    "url": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
    "source": "CNBC",
    "date": "2026-12-11",
    "topic": "elections_politics"
+  },
+  {
+   "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+   "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+   "source": "CNBC",
+   "date": "2026-12-11",
+   "topic": "energy"
+  },
+  {
+   "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+   "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+   "source": "CNBC",
+   "date": "2026-12-11",
+   "topic": "inflation"
+  },
+  {
+   "title": "Trump says Putin agreed to \u2018Holiday Ceasefire\u2019 in war on Ukraine",
+   "url": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
+   "source": "CNBC",
+   "date": "2026-12-11",
+   "topic": "geopolitics"
+  },
+  {
+   "title": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+   "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+   "source": "CNBC",
+   "date": "2026-12-11",
+   "topic": "geopolitics"
+  },
+  {
+   "title": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
+   "url": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
+   "source": "CNBC",
+   "date": "2026-12-11",
+   "topic": "fed_rates"
+  },
+  {
+   "title": "Nvidia is changing the way it supplies its new chips. Here\u2019s what that could mean for revenue.",
+   "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-11",
+   "topic": "earnings"
+  },
+  {
+   "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+   "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-11",
+   "topic": "fed_rates"
+  },
+  {
+   "title": "Economist discusses latest Consumer Price Index report",
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6070992/economist-discusses-latest-consumer-price-index-report",
+   "source": "NPR",
+   "date": "2026-12-11",
+   "topic": "inflation"
+  },
+  {
+   "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+   "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
+   "source": "New York Times",
+   "date": "2026-12-11",
+   "topic": "jobs_economy"
   },
   {
    "title": "Senate stumbles on funding proposal, as shutdown looms",
@@ -202,104 +279,6 @@
    "source": "New York Times",
    "date": "2026-12-10",
    "topic": "jobs_economy"
-  },
-  {
-   "title": "Federal Reserve issues FOMC statement",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-   "source": "Federal Reserve",
-   "date": "2026-12-09",
-   "topic": "fed_rates"
-  },
-  {
-   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-   "source": "Federal Reserve",
-   "date": "2026-12-09",
-   "topic": "fed_rates"
-  },
-  {
-   "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-   "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-   "source": "CNBC",
-   "date": "2026-12-09",
-   "topic": "fed_rates"
-  },
-  {
-   "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-   "source": "CNBC",
-   "date": "2026-12-09",
-   "topic": "earnings"
-  },
-  {
-   "title": "House advances bill to curb congressional stock trading, with few legislative days left",
-   "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
-   "source": "CNBC",
-   "date": "2026-12-09",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-   "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-   "source": "CNBC",
-   "date": "2026-12-09",
-   "topic": "fed_rates"
-  },
-  {
-   "title": "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
-   "url": "https://www.cnbc.com/2026/12/09/cramer-the-feds-rate-hikes-are-worth-the-short-term-pain-heres-why.html",
-   "source": "CNBC",
-   "date": "2026-12-09",
-   "topic": "fed_rates"
-  },
-  {
-   "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-   "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
-   "source": "CNBC",
-   "date": "2026-12-09",
-   "topic": "inflation"
-  },
-  {
-   "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
-   "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
-   "source": "CNBC",
-   "date": "2026-12-09",
-   "topic": "energy"
-  },
-  {
-   "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
-   "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
-   "source": "CNBC",
-   "date": "2026-12-09",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
-   "url": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
-   "source": "CNBC",
-   "date": "2026-12-09",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-   "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-   "source": "CNBC Finance",
-   "date": "2026-12-09",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
-   "url": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html",
-   "source": "New York Times",
-   "date": "2026-12-09",
-   "topic": "inflation"
-  },
-  {
-   "title": "U.S. Trade Deficit Spikes in October, Defying Trump\u2019s Goals",
-   "url": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
-   "source": "New York Times",
-   "date": "2026-12-09",
-   "topic": "fiscal_debt"
   }
  ],
  "cycle": [
@@ -309,7 +288,7 @@
    "years": 19,
    "stocks_median": 0.09061946902654872,
    "stocks_down_years": 7,
-   "bonds_median": 0.030573058569955402,
+   "bonds_median": 0.03057305856995507,
    "bond_years": 16,
    "current": false
   },
@@ -319,7 +298,7 @@
    "years": 19,
    "stocks_median": 0.010620399579390094,
    "stocks_down_years": 8,
-   "bonds_median": 0.05998530049186712,
+   "bonds_median": 0.059985300491867566,
    "bond_years": 15,
    "current": true
   },
@@ -339,7 +318,7 @@
    "years": 19,
    "stocks_median": 0.11779554059739161,
    "stocks_down_years": 3,
-   "bonds_median": 0.038214196982707116,
+   "bonds_median": 0.03821419698270789,
    "bond_years": 16,
    "current": false
   }
