@@ -15,6 +15,11 @@
     "date": "2027-03-17",
     "type": "fomc",
     "note": "Decision day with new projections (meeting March 16-17, tentative)"
+   },
+   {
+    "date": "2027-04-14",
+    "type": "earnings_season",
+    "note": "Approximate"
    }
   ],
   "unavailable": [
@@ -25,9 +30,86 @@
    "retail_sales"
   ],
   "warnings": [],
-  "as_of": "2026-12-14"
+  "as_of": "2026-12-15"
  },
  "news": [
+  {
+   "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+   "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+   "source": "CNBC",
+   "date": "2026-12-15",
+   "topic": "trade_tariffs"
+  },
+  {
+   "title": "Treasury yields steady as traders brace for wholesale inflation data",
+   "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
+   "source": "CNBC",
+   "date": "2026-12-15",
+   "topic": "fed_rates"
+  },
+  {
+   "title": "Why Oracle\u2019s earnings beat could bring good news for the AI trade",
+   "url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-15",
+   "topic": "earnings"
+  },
+  {
+   "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+   "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+   "source": "CNBC",
+   "date": "2026-12-14",
+   "topic": "earnings"
+  },
+  {
+   "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+   "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+   "source": "CNBC",
+   "date": "2026-12-14",
+   "topic": "earnings"
+  },
+  {
+   "title": "Options traders see big moves for Oracle's earnings. Here are the trades",
+   "url": "https://www.cnbc.com/2026/12/14/options-traders-see-big-moves-for-oracles-earnings-here-are-the-trades.html",
+   "source": "CNBC",
+   "date": "2026-12-14",
+   "topic": "earnings"
+  },
+  {
+   "title": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers\u2019 private credit bets",
+   "url": "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
+   "source": "CNBC",
+   "date": "2026-12-14",
+   "topic": "banking_credit"
+  },
+  {
+   "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump\u2019s G20",
+   "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+   "source": "CNBC",
+   "date": "2026-12-14",
+   "topic": "trade_tariffs"
+  },
+  {
+   "title": "India\u2019s retail inflation jumps to 6.17% in November, undershooting forecasts",
+   "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+   "source": "CNBC Economy",
+   "date": "2026-12-14",
+   "topic": "inflation"
+  },
+  {
+   "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+   "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+   "source": "CNBC Finance",
+   "date": "2026-12-14",
+   "topic": "fed_rates"
+  },
+  {
+   "title": "Oracle\u2019s shares jump after earnings beat and new cloud deals",
+   "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-14",
+   "topic": "earnings"
+  },
   {
    "title": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
    "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
@@ -90,62 +172,6 @@
    "source": "MarketWatch",
    "date": "2026-12-13",
    "topic": "fed_rates"
-  },
-  {
-   "title": "Senate passes funding bill, averting government shutdown with hours to spare",
-   "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-   "source": "CNBC",
-   "date": "2026-12-12",
-   "topic": "fiscal_debt"
-  },
-  {
-   "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
-   "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-12",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
-   "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
-   "source": "CNBC",
-   "date": "2026-12-12",
-   "topic": "trade_tariffs"
-  },
-  {
-   "title": "Trump signs funding bill to avoid government shutdown",
-   "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
-   "source": "CNBC",
-   "date": "2026-12-12",
-   "topic": "fiscal_debt"
-  },
-  {
-   "title": "From sports combos to election contracts, here\u2019s where Kalshi\u2019s big block trades happen",
-   "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
-   "source": "CNBC",
-   "date": "2026-12-12",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
-   "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
-   "source": "CNBC",
-   "date": "2026-12-12",
-   "topic": "fed_rates"
-  },
-  {
-   "title": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-   "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-12",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
-   "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-12",
-   "topic": "fed_rates"
   }
  ],
  "cycle": [
@@ -155,7 +181,7 @@
    "years": 19,
    "stocks_median": 0.09061946902654872,
    "stocks_down_years": 7,
-   "bonds_median": 0.030573058569955736,
+   "bonds_median": 0.03057386595527012,
    "bond_years": 16,
    "current": false
   },
@@ -165,7 +191,7 @@
    "years": 19,
    "stocks_median": 0.010620399579390094,
    "stocks_down_years": 8,
-   "bonds_median": 0.0599839543830647,
+   "bonds_median": 0.05998530049186801,
    "bond_years": 15,
    "current": true
   },
@@ -185,7 +211,7 @@
    "years": 19,
    "stocks_median": 0.11779554059739161,
    "stocks_down_years": 3,
-   "bonds_median": 0.03821419698270734,
+   "bonds_median": 0.03821419698270723,
    "bond_years": 16,
    "current": false
   }
