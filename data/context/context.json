@@ -30,9 +30,86 @@
    "retail_sales"
   ],
   "warnings": [],
-  "as_of": "2026-12-16"
+  "as_of": "2026-12-17"
  },
  "news": [
+  {
+   "title": "House votes to override Trump veto of Epstein files bill",
+   "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+   "source": "CNBC",
+   "date": "2026-12-17",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+   "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+   "source": "CNBC",
+   "date": "2026-12-17",
+   "topic": "inflation"
+  },
+  {
+   "title": "Nike is set to report earnings after the bell. Here's what to expect",
+   "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+   "source": "CNBC",
+   "date": "2026-12-17",
+   "topic": "earnings"
+  },
+  {
+   "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+   "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+   "source": "CNBC",
+   "date": "2026-12-17",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+   "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+   "source": "CNBC",
+   "date": "2026-12-17",
+   "topic": "energy"
+  },
+  {
+   "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+   "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "source": "CNBC",
+   "date": "2026-12-17",
+   "topic": "fed_rates"
+  },
+  {
+   "title": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
+   "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+   "source": "CNBC Economy",
+   "date": "2026-12-17",
+   "topic": "fed_rates"
+  },
+  {
+   "title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+   "url": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-17",
+   "topic": "trade_tariffs"
+  },
+  {
+   "title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia\u2019s advanced chips at Senate hearing",
+   "url": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-17",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "We planned a trip to Italy on our Social Security budget \u2014 and saved hundreds of dollars by using AI",
+   "url": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-17",
+   "topic": "fiscal_debt"
+  },
+  {
+   "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
+   "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+   "source": "New York Times",
+   "date": "2026-12-17",
+   "topic": "elections_politics"
+  },
   {
    "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
    "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
@@ -123,62 +200,6 @@
    "source": "MarketWatch",
    "date": "2026-12-15",
    "topic": "earnings"
-  },
-  {
-   "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-   "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-   "source": "CNBC",
-   "date": "2026-12-14",
-   "topic": "earnings"
-  },
-  {
-   "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
-   "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
-   "source": "CNBC",
-   "date": "2026-12-14",
-   "topic": "earnings"
-  },
-  {
-   "title": "Options traders see big moves for Oracle's earnings. Here are the trades",
-   "url": "https://www.cnbc.com/2026/12/14/options-traders-see-big-moves-for-oracles-earnings-here-are-the-trades.html",
-   "source": "CNBC",
-   "date": "2026-12-14",
-   "topic": "earnings"
-  },
-  {
-   "title": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers\u2019 private credit bets",
-   "url": "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
-   "source": "CNBC",
-   "date": "2026-12-14",
-   "topic": "banking_credit"
-  },
-  {
-   "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump\u2019s G20",
-   "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
-   "source": "CNBC",
-   "date": "2026-12-14",
-   "topic": "trade_tariffs"
-  },
-  {
-   "title": "India\u2019s retail inflation jumps to 6.17% in November, undershooting forecasts",
-   "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
-   "source": "CNBC Economy",
-   "date": "2026-12-14",
-   "topic": "inflation"
-  },
-  {
-   "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-   "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-   "source": "CNBC Finance",
-   "date": "2026-12-14",
-   "topic": "fed_rates"
-  },
-  {
-   "title": "Oracle\u2019s shares jump after earnings beat and new cloud deals",
-   "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-14",
-   "topic": "earnings"
   }
  ],
  "cycle": [
@@ -198,7 +219,7 @@
    "years": 19,
    "stocks_median": 0.010620399579390094,
    "stocks_down_years": 8,
-   "bonds_median": 0.05998664660067132,
+   "bonds_median": 0.05998672734933308,
    "bond_years": 15,
    "current": true
   },
@@ -218,7 +239,7 @@
    "years": 19,
    "stocks_median": 0.11779554059739161,
    "stocks_down_years": 3,
-   "bonds_median": 0.03821419698270745,
+   "bonds_median": 0.03821419698270678,
    "bond_years": 16,
    "current": false
   }
