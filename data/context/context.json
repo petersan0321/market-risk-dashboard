@@ -30,9 +30,79 @@
    "retail_sales"
   ],
   "warnings": [],
-  "as_of": "2026-12-17"
+  "as_of": "2026-12-18"
  },
  "news": [
+  {
+   "title": "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
+   "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+   "source": "CNBC",
+   "date": "2026-12-18",
+   "topic": "fed_rates"
+  },
+  {
+   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "source": "CNBC",
+   "date": "2026-12-18",
+   "topic": "fed_rates"
+  },
+  {
+   "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
+   "url": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
+   "source": "CNBC",
+   "date": "2026-12-18",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+   "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+   "source": "CNBC",
+   "date": "2026-12-18",
+   "topic": "earnings"
+  },
+  {
+   "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+   "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+   "source": "CNBC",
+   "date": "2026-12-18",
+   "topic": "energy"
+  },
+  {
+   "title": "What\u2019s next for Nvidia after Lutnick\u2019s grilling in Congress",
+   "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+   "source": "CNBC",
+   "date": "2026-12-18",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "source": "CNBC Economy",
+   "date": "2026-12-18",
+   "topic": "inflation"
+  },
+  {
+   "title": "Why Micron\u2019s stock is sliding after earnings \u2014 and weighing down the broader AI trade",
+   "url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-18",
+   "topic": "earnings"
+  },
+  {
+   "title": "Micron\u2019s days of blowout earnings forecasts may be in the past",
+   "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-18",
+   "topic": "earnings"
+  },
+  {
+   "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-18",
+   "topic": "banking_credit"
+  },
   {
    "title": "House votes to override Trump veto of Epstein files bill",
    "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
@@ -111,6 +181,20 @@
    "topic": "elections_politics"
   },
   {
+   "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+   "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+   "source": "CNBC",
+   "date": "2026-12-17",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+   "url": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
+   "source": "CNBC",
+   "date": "2026-12-17",
+   "topic": "geopolitics"
+  },
+  {
    "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
    "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
    "source": "CNBC",
@@ -144,62 +228,6 @@
    "source": "MarketWatch",
    "date": "2026-12-16",
    "topic": "fiscal_debt"
-  },
-  {
-   "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
-   "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
-   "source": "CNBC",
-   "date": "2026-12-15",
-   "topic": "trade_tariffs"
-  },
-  {
-   "title": "Treasury yields steady as traders brace for wholesale inflation data",
-   "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
-   "source": "CNBC",
-   "date": "2026-12-15",
-   "topic": "fed_rates"
-  },
-  {
-   "title": "Why Oracle\u2019s earnings beat could bring good news for the AI trade",
-   "url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-15",
-   "topic": "earnings"
-  },
-  {
-   "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-   "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-   "source": "CNBC",
-   "date": "2026-12-15",
-   "topic": "fed_rates"
-  },
-  {
-   "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
-   "url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
-   "source": "CNBC",
-   "date": "2026-12-15",
-   "topic": "energy"
-  },
-  {
-   "title": "How falling oil prices can take pressure off the Fed and help stocks",
-   "url": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html",
-   "source": "CNBC",
-   "date": "2026-12-15",
-   "topic": "fed_rates"
-  },
-  {
-   "title": "The economy isn't doing Main Street many favors",
-   "url": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
-   "source": "CNBC",
-   "date": "2026-12-15",
-   "topic": "jobs_economy"
-  },
-  {
-   "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
-   "url": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-15",
-   "topic": "earnings"
   }
  ],
  "cycle": [
@@ -209,7 +237,7 @@
    "years": 19,
    "stocks_median": 0.09061946902654872,
    "stocks_down_years": 7,
-   "bonds_median": 0.030573058569955847,
+   "bonds_median": 0.03057305856995496,
    "bond_years": 16,
    "current": false
   },
@@ -219,7 +247,7 @@
    "years": 19,
    "stocks_median": 0.010620399579390094,
    "stocks_down_years": 8,
-   "bonds_median": 0.05998672734933308,
+   "bonds_median": 0.059985300491866456,
    "bond_years": 15,
    "current": true
   },
@@ -239,7 +267,7 @@
    "years": 19,
    "stocks_median": 0.11779554059739161,
    "stocks_down_years": 3,
-   "bonds_median": 0.03821419698270678,
+   "bonds_median": 0.038213134259579395,
    "bond_years": 16,
    "current": false
   }

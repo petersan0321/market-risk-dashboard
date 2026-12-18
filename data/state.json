@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "overall": {
-  "score": 59.6,
+  "score": 58.7,
   "band": "Normal"
  },
  "categories": {
@@ -28,7 +28,7 @@
   "core_pce_6m": "amber",
   "breakeven_10y": "green",
   "wages_yoy": "green",
-  "oil_yoy": "red",
+  "oil_yoy": "amber",
   "cfnai_ma3": "amber",
   "permits_yoy": "amber",
   "retail_sales_yoy": "green",
@@ -46,9 +46,9 @@
   "cape": "red",
   "equity_risk_premium": "amber",
   "vix": "amber",
-  "vix_term": "red",
+  "vix_term": "amber",
   "breadth_rsp_spy": "green",
-  "spx_vs_200dma": "red",
+  "spx_vs_200dma": "amber",
   "spx_drawdown": "amber",
   "dollar_yoy": "amber",
   "copper_gold": "amber",
