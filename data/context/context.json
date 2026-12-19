@@ -30,9 +30,30 @@
    "retail_sales"
   ],
   "warnings": [],
-  "as_of": "2026-12-18"
+  "as_of": "2026-12-19"
  },
  "news": [
+  {
+   "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here\u2019s what may be on the table",
+   "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+   "source": "CNBC",
+   "date": "2026-12-19",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-19",
+   "topic": "banking_credit"
+  },
+  {
+   "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+   "url": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-19",
+   "topic": "inflation"
+  },
   {
    "title": "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
    "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
@@ -102,6 +123,20 @@
    "source": "MarketWatch",
    "date": "2026-12-18",
    "topic": "banking_credit"
+  },
+  {
+   "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+   "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+   "source": "CNBC",
+   "date": "2026-12-18",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+   "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+   "source": "CNBC",
+   "date": "2026-12-18",
+   "topic": "elections_politics"
   },
   {
    "title": "House votes to override Trump veto of Epstein files bill",
@@ -193,41 +228,6 @@
    "source": "CNBC",
    "date": "2026-12-17",
    "topic": "geopolitics"
-  },
-  {
-   "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-   "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
-   "source": "CNBC",
-   "date": "2026-12-16",
-   "topic": "trade_tariffs"
-  },
-  {
-   "title": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
-   "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-   "source": "CNBC",
-   "date": "2026-12-16",
-   "topic": "banking_credit"
-  },
-  {
-   "title": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here\u2019s the possible danger to markets.",
-   "url": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-16",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "My best friend paused paying off her $61,000 in student loans for years. Here\u2019s what experts say she should do.",
-   "url": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-16",
-   "topic": "banking_credit"
-  },
-  {
-   "title": "How AI helped us plan a trip to Italy on our Social Security budget \u2014 and save hundreds of dollars",
-   "url": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-16",
-   "topic": "fiscal_debt"
   }
  ],
  "cycle": [
@@ -237,7 +237,7 @@
    "years": 19,
    "stocks_median": 0.09061946902654872,
    "stocks_down_years": 7,
-   "bonds_median": 0.03057305856995496,
+   "bonds_median": 0.0305741138168778,
    "bond_years": 16,
    "current": false
   },
@@ -247,7 +247,7 @@
    "years": 19,
    "stocks_median": 0.010620399579390094,
    "stocks_down_years": 8,
-   "bonds_median": 0.059985300491866456,
+   "bonds_median": 0.05998659607989376,
    "bond_years": 15,
    "current": true
   },
@@ -267,7 +267,7 @@
    "years": 19,
    "stocks_median": 0.11779554059739161,
    "stocks_down_years": 3,
-   "bonds_median": 0.038213134259579395,
+   "bonds_median": 0.03821376220482797,
    "bond_years": 16,
    "current": false
   }
