@@ -30,9 +30,93 @@
    "retail_sales"
   ],
   "warnings": [],
-  "as_of": "2026-12-21"
+  "as_of": "2026-12-22"
  },
  "news": [
+  {
+   "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
+   "url": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
+   "source": "CNBC",
+   "date": "2026-12-22",
+   "topic": "jobs_economy"
+  },
+  {
+   "title": "Nvidia credit rating cut by S&P Global due to \u2018potential export-control violations\u2019 and \u2018executive oversight\u2019",
+   "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+   "source": "CNBC",
+   "date": "2026-12-22",
+   "topic": "banking_credit"
+  },
+  {
+   "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+   "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+   "source": "CNBC",
+   "date": "2026-12-22",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "Chip stocks fall after House passes bill tightening AI export controls",
+   "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "source": "CNBC",
+   "date": "2026-12-22",
+   "topic": "trade_tariffs"
+  },
+  {
+   "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+   "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+   "source": "CNBC",
+   "date": "2026-12-22",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+   "url": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+   "source": "CNBC",
+   "date": "2026-12-22",
+   "topic": "banking_credit"
+  },
+  {
+   "title": "Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation",
+   "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+   "source": "CNBC",
+   "date": "2026-12-22",
+   "topic": "trade_tariffs"
+  },
+  {
+   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+   "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+   "source": "CNBC",
+   "date": "2026-12-22",
+   "topic": "inflation"
+  },
+  {
+   "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+   "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+   "source": "CNBC",
+   "date": "2026-12-22",
+   "topic": "fed_rates"
+  },
+  {
+   "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+   "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+   "source": "CNBC",
+   "date": "2026-12-22",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni\u00f1o",
+   "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+   "source": "CNBC Finance",
+   "date": "2026-12-22",
+   "topic": "geopolitics"
+  },
+  {
+   "title": "Christmas tree indicator points to cautious consumer spending",
+   "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+   "source": "CNBC Finance",
+   "date": "2026-12-22",
+   "topic": "jobs_economy"
+  },
   {
    "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
    "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
@@ -111,6 +195,13 @@
    "topic": "jobs_economy"
   },
   {
+   "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+   "source": "Federal Reserve",
+   "date": "2026-12-21",
+   "topic": "fed_rates"
+  },
+  {
    "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here\u2019s how to get it",
    "url": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
    "source": "CNBC",
@@ -137,34 +228,6 @@
    "source": "MarketWatch",
    "date": "2026-12-20",
    "topic": "elections_politics"
-  },
-  {
-   "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here\u2019s what may be on the table",
-   "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
-   "source": "CNBC",
-   "date": "2026-12-19",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-19",
-   "topic": "banking_credit"
-  },
-  {
-   "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
-   "url": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-19",
-   "topic": "inflation"
-  },
-  {
-   "title": "Buy now, pay later loans being used more and more for groceries",
-   "url": "https://www.npr.org/2026/12/19/nx-s1-6071666-e1/buy-now-pay-later-loans-being-used-more-and-more-for-groceries",
-   "source": "NPR",
-   "date": "2026-12-19",
-   "topic": "banking_credit"
   }
  ],
  "cycle": [
@@ -174,7 +237,7 @@
    "years": 19,
    "stocks_median": 0.09061946902654872,
    "stocks_down_years": 7,
-   "bonds_median": 0.030572468874408454,
+   "bonds_median": 0.030572468874408565,
    "bond_years": 16,
    "current": false
   },
@@ -184,7 +247,7 @@
    "years": 19,
    "stocks_median": 0.010620399579390094,
    "stocks_down_years": 8,
-   "bonds_median": 0.05998516382621899,
+   "bonds_median": 0.05998659607989443,
    "bond_years": 15,
    "current": true
   },
@@ -204,7 +267,7 @@
    "years": 19,
    "stocks_median": 0.11779554059739161,
    "stocks_down_years": 3,
-   "bonds_median": 0.038212734349960864,
+   "bonds_median": 0.03821482894901085,
    "bond_years": 16,
    "current": false
   }
