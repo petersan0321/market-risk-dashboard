@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "overall": {
   "score": 57.1,
   "band": "Normal"
@@ -21,7 +21,7 @@
   "curve_10y2y": "amber",
   "curve_10y3m": "amber",
   "real_yield_10y": "red",
-  "term_premium": null,
+  "term_premium": "green",
   "fed_balance_sheet": "green",
   "move_index": "amber",
   "cpi_yoy": "amber",
@@ -29,7 +29,7 @@
   "breakeven_10y": "green",
   "wages_yoy": "green",
   "oil_yoy": "amber",
-  "cfnai_ma3": "green",
+  "cfnai_ma3": "amber",
   "permits_yoy": "amber",
   "retail_sales_yoy": "green",
   "indpro_yoy": "amber",

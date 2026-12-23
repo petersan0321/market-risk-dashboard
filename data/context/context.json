@@ -30,9 +30,72 @@
    "retail_sales"
   ],
   "warnings": [],
-  "as_of": "2026-12-22"
+  "as_of": "2026-12-23"
  },
  "news": [
+  {
+   "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
+   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "source": "CNBC",
+   "date": "2026-12-23",
+   "topic": "inflation"
+  },
+  {
+   "title": "Republicans are losing faith in the economy under Trump, surveys show",
+   "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
+   "source": "CNBC",
+   "date": "2026-12-23",
+   "topic": "jobs_economy"
+  },
+  {
+   "title": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
+   "url": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
+   "source": "CNBC",
+   "date": "2026-12-23",
+   "topic": "banking_credit"
+  },
+  {
+   "title": "Trump says 'no immediate plan' for new military action against Iran",
+   "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+   "source": "CNBC",
+   "date": "2026-12-23",
+   "topic": "geopolitics"
+  },
+  {
+   "title": "Ukrainian debt \u2018unsustainable,\u2019 IMF warns, ahead of holiday ceasefire with Russia",
+   "url": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
+   "source": "CNBC",
+   "date": "2026-12-23",
+   "topic": "geopolitics"
+  },
+  {
+   "title": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
+   "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "source": "CNBC",
+   "date": "2026-12-23",
+   "topic": "fed_rates"
+  },
+  {
+   "title": "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
+   "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+   "source": "CNBC Economy",
+   "date": "2026-12-23",
+   "topic": "banking_credit"
+  },
+  {
+   "title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
+   "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-23",
+   "topic": "trade_tariffs"
+  },
+  {
+   "title": "The AI investment boom drove the economy in 2026. Is it running out of steam?",
+   "url": "https://www.marketwatch.com/story/the-ai-investment-boom-drove-the-economy-in-2026-is-it-running-out-of-steam-c8f7725c?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-23",
+   "topic": "jobs_economy"
+  },
   {
    "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
    "url": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
@@ -200,34 +263,6 @@
    "source": "Federal Reserve",
    "date": "2026-12-21",
    "topic": "fed_rates"
-  },
-  {
-   "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here\u2019s how to get it",
-   "url": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
-   "source": "CNBC",
-   "date": "2026-12-20",
-   "topic": "banking_credit"
-  },
-  {
-   "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-   "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-   "source": "CNBC",
-   "date": "2026-12-20",
-   "topic": "earnings"
-  },
-  {
-   "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-20",
-   "topic": "banking_credit"
-  },
-  {
-   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-20",
-   "topic": "elections_politics"
   }
  ],
  "cycle": [
@@ -237,7 +272,7 @@
    "years": 19,
    "stocks_median": 0.09061946902654872,
    "stocks_down_years": 7,
-   "bonds_median": 0.030572468874408565,
+   "bonds_median": 0.030573279312855806,
    "bond_years": 16,
    "current": false
   },
@@ -247,7 +282,7 @@
    "years": 19,
    "stocks_median": 0.010620399579390094,
    "stocks_down_years": 8,
-   "bonds_median": 0.05998659607989443,
+   "bonds_median": 0.05998659607989487,
    "bond_years": 15,
    "current": true
   },
@@ -267,7 +302,7 @@
    "years": 19,
    "stocks_median": 0.11779554059739161,
    "stocks_down_years": 3,
-   "bonds_median": 0.03821482894901085,
+   "bonds_median": 0.03821273434996175,
    "bond_years": 16,
    "current": false
   }
