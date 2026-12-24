@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "overall": {
-  "score": 57.1,
+  "score": 56.7,
   "band": "Normal"
  },
  "categories": {
@@ -28,7 +28,7 @@
   "core_pce_6m": "amber",
   "breakeven_10y": "green",
   "wages_yoy": "green",
-  "oil_yoy": "amber",
+  "oil_yoy": "red",
   "cfnai_ma3": "amber",
   "permits_yoy": "amber",
   "retail_sales_yoy": "green",

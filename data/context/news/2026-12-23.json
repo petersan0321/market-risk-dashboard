@@ -61,5 +61,19 @@
   "source": "MarketWatch",
   "date": "2026-12-23",
   "topic": "jobs_economy"
+ },
+ {
+  "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+  "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+  "source": "CNBC",
+  "date": "2026-12-23",
+  "topic": "fed_rates"
+ },
+ {
+  "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip",
+  "url": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
+  "source": "NPR",
+  "date": "2026-12-23",
+  "topic": "inflation"
  }
 ]
