@@ -30,9 +30,23 @@
    "retail_sales"
   ],
   "warnings": [],
-  "as_of": "2026-12-24"
+  "as_of": "2026-12-25"
  },
  "news": [
+  {
+   "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
+   "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+   "source": "CNBC",
+   "date": "2026-12-25",
+   "topic": "banking_credit"
+  },
+  {
+   "title": "Is it fair to ask a family member for a loan right before Christmas?",
+   "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-25",
+   "topic": "banking_credit"
+  },
   {
    "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
    "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
@@ -50,6 +64,13 @@
   {
    "title": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement",
    "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-24",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "date": "2026-12-24",
    "topic": "elections_politics"
@@ -130,90 +151,6 @@
    "source": "NPR",
    "date": "2026-12-23",
    "topic": "inflation"
-  },
-  {
-   "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
-   "url": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
-   "source": "CNBC",
-   "date": "2026-12-22",
-   "topic": "jobs_economy"
-  },
-  {
-   "title": "Nvidia credit rating cut by S&P Global due to \u2018potential export-control violations\u2019 and \u2018executive oversight\u2019",
-   "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-   "source": "CNBC",
-   "date": "2026-12-22",
-   "topic": "banking_credit"
-  },
-  {
-   "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-   "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
-   "source": "CNBC",
-   "date": "2026-12-22",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "Chip stocks fall after House passes bill tightening AI export controls",
-   "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "source": "CNBC",
-   "date": "2026-12-22",
-   "topic": "trade_tariffs"
-  },
-  {
-   "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-   "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-   "source": "CNBC",
-   "date": "2026-12-22",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
-   "url": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
-   "source": "CNBC",
-   "date": "2026-12-22",
-   "topic": "banking_credit"
-  },
-  {
-   "title": "Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation",
-   "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
-   "source": "CNBC",
-   "date": "2026-12-22",
-   "topic": "trade_tariffs"
-  },
-  {
-   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-   "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-   "source": "CNBC",
-   "date": "2026-12-22",
-   "topic": "inflation"
-  },
-  {
-   "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-   "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-   "source": "CNBC",
-   "date": "2026-12-22",
-   "topic": "fed_rates"
-  },
-  {
-   "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
-   "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-   "source": "CNBC",
-   "date": "2026-12-22",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni\u00f1o",
-   "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "source": "CNBC Finance",
-   "date": "2026-12-22",
-   "topic": "geopolitics"
-  },
-  {
-   "title": "Christmas tree indicator points to cautious consumer spending",
-   "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-   "source": "CNBC Finance",
-   "date": "2026-12-22",
-   "topic": "jobs_economy"
   }
  ],
  "cycle": [
@@ -223,7 +160,7 @@
    "years": 19,
    "stocks_median": 0.09061946902654872,
    "stocks_down_years": 7,
-   "bonds_median": 0.030573279312855695,
+   "bonds_median": 0.030573279312856028,
    "bond_years": 16,
    "current": false
   },
@@ -233,7 +170,7 @@
    "years": 19,
    "stocks_median": 0.010620399579390094,
    "stocks_down_years": 8,
-   "bonds_median": 0.059985163826220766,
+   "bonds_median": 0.05998659607989487,
    "bond_years": 15,
    "current": true
   },
@@ -253,7 +190,7 @@
    "years": 19,
    "stocks_median": 0.11779554059739161,
    "stocks_down_years": 3,
-   "bonds_median": 0.03821482894901074,
+   "bonds_median": 0.038212734349960975,
    "bond_years": 16,
    "current": false
   }

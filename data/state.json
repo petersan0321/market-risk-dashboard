@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-24",
+ "as_of": "2026-12-25",
  "overall": {
-  "score": 56.7,
+  "score": 56.4,
   "band": "Normal"
  },
  "categories": {
@@ -23,7 +23,7 @@
   "real_yield_10y": "red",
   "term_premium": "green",
   "fed_balance_sheet": "green",
-  "move_index": "amber",
+  "move_index": "green",
   "cpi_yoy": "amber",
   "core_pce_6m": "amber",
   "breakeven_10y": "green",
@@ -49,7 +49,7 @@
   "vix_term": "green",
   "breadth_rsp_spy": "green",
   "spx_vs_200dma": "amber",
-  "spx_drawdown": "amber",
+  "spx_drawdown": "green",
   "dollar_yoy": "amber",
   "copper_gold": "green",
   "gold_yoy": "green",
