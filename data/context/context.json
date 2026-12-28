@@ -30,9 +30,72 @@
    "retail_sales"
   ],
   "warnings": [],
-  "as_of": "2026-12-27"
+  "as_of": "2026-12-28"
  },
  "news": [
+  {
+   "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
+   "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+   "source": "CNBC",
+   "date": "2026-12-28",
+   "topic": "geopolitics"
+  },
+  {
+   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+   "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+   "source": "CNBC",
+   "date": "2026-12-28",
+   "topic": "fed_rates"
+  },
+  {
+   "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+   "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+   "source": "CNBC",
+   "date": "2026-12-28",
+   "topic": "trade_tariffs"
+  },
+  {
+   "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+   "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+   "source": "CNBC",
+   "date": "2026-12-28",
+   "topic": "energy"
+  },
+  {
+   "title": "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
+   "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+   "source": "CNBC",
+   "date": "2026-12-28",
+   "topic": "banking_credit"
+  },
+  {
+   "title": "Trump calls the Fed America\u2019s biggest enemy. Here\u2019s why \u2014 and why he can\u2019t stop rate hikes.",
+   "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-28",
+   "topic": "fed_rates"
+  },
+  {
+   "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+   "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-28",
+   "topic": "earnings"
+  },
+  {
+   "title": "Brookings Institution's David Wessel shares predictions for the U.S. economy in 2027",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6091275/brookings-institutions-david-wessel-shares-predictions-for-the-u-s-economy-in-2027",
+   "source": "NPR",
+   "date": "2026-12-28",
+   "topic": "jobs_economy"
+  },
+  {
+   "title": "A look at the U.S. economy in 2026",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6088814/a-look-at-the-u-s-economy-in-2026",
+   "source": "NPR",
+   "date": "2026-12-28",
+   "topic": "jobs_economy"
+  },
   {
    "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
@@ -60,27 +123,6 @@
    "source": "MarketWatch",
    "date": "2026-12-26",
    "topic": "earnings"
-  },
-  {
-   "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
-   "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-   "source": "CNBC",
-   "date": "2026-12-25",
-   "topic": "banking_credit"
-  },
-  {
-   "title": "Is it fair to ask a family member for a loan right before Christmas?",
-   "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-25",
-   "topic": "banking_credit"
-  },
-  {
-   "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-25",
-   "topic": "banking_credit"
   }
  ],
  "cycle": [
@@ -90,7 +132,7 @@
    "years": 19,
    "stocks_median": 0.09061946902654872,
    "stocks_down_years": 7,
-   "bonds_median": 0.030573279312855806,
+   "bonds_median": 0.030572468874408787,
    "bond_years": 16,
    "current": false
   },
@@ -100,7 +142,7 @@
    "years": 19,
    "stocks_median": 0.010620399579390094,
    "stocks_down_years": 8,
-   "bonds_median": 0.059986596079894206,
+   "bonds_median": 0.059986596079895316,
    "bond_years": 15,
    "current": true
   },
@@ -120,7 +162,7 @@
    "years": 19,
    "stocks_median": 0.11779554059739161,
    "stocks_down_years": 3,
-   "bonds_median": 0.03821376220482875,
+   "bonds_median": 0.038213762204828194,
    "bond_years": 16,
    "current": false
   }

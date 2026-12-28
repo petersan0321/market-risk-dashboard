@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-25",
+ "as_of": "2026-12-28",
  "overall": {
-  "score": 56.4,
+  "score": 56.5,
   "band": "Normal"
  },
  "categories": {
@@ -21,7 +21,7 @@
   "curve_10y2y": "amber",
   "curve_10y3m": "amber",
   "real_yield_10y": "red",
-  "term_premium": "green",
+  "term_premium": null,
   "fed_balance_sheet": "green",
   "move_index": "green",
   "cpi_yoy": "amber",
