@@ -20,6 +20,11 @@
     "date": "2027-04-14",
     "type": "earnings_season",
     "note": "Approximate"
+   },
+   {
+    "date": "2027-04-28",
+    "type": "fomc",
+    "note": "Decision day (meeting April 27-28, tentative)"
    }
   ],
   "unavailable": [
@@ -30,9 +35,30 @@
    "retail_sales"
   ],
   "warnings": [],
-  "as_of": "2026-12-28"
+  "as_of": "2026-12-29"
  },
  "news": [
+  {
+   "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+   "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+   "source": "CNBC",
+   "date": "2026-12-29",
+   "topic": "elections_politics"
+  },
+  {
+   "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+   "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+   "source": "CNBC",
+   "date": "2026-12-29",
+   "topic": "geopolitics"
+  },
+  {
+   "title": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement",
+   "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-29",
+   "topic": "elections_politics"
+  },
   {
    "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
    "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
@@ -109,20 +135,6 @@
    "source": "NPR",
    "date": "2026-12-27",
    "topic": "energy"
-  },
-  {
-   "title": "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
-   "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-   "source": "CNBC",
-   "date": "2026-12-26",
-   "topic": "geopolitics"
-  },
-  {
-   "title": "The S&P 500\u2019s earnings growth runs through Nvidia and Micron \u2014 for now",
-   "url": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-26",
-   "topic": "earnings"
   }
  ],
  "cycle": [
@@ -132,7 +144,7 @@
    "years": 19,
    "stocks_median": 0.09061946902654872,
    "stocks_down_years": 7,
-   "bonds_median": 0.030572468874408787,
+   "bonds_median": 0.03057327931285525,
    "bond_years": 16,
    "current": false
   },
@@ -142,7 +154,7 @@
    "years": 19,
    "stocks_median": 0.010620399579390094,
    "stocks_down_years": 8,
-   "bonds_median": 0.059986596079895316,
+   "bonds_median": 0.059985163826219656,
    "bond_years": 15,
    "current": true
   },
@@ -162,7 +174,7 @@
    "years": 19,
    "stocks_median": 0.11779554059739161,
    "stocks_down_years": 3,
-   "bonds_median": 0.038213762204828194,
+   "bonds_median": 0.03821482894901085,
    "bond_years": 16,
    "current": false
   }

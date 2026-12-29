@@ -19,6 +19,11 @@
    "date": "2027-04-14",
    "type": "earnings_season",
    "note": "Approximate"
+  },
+  {
+   "date": "2027-04-28",
+   "type": "fomc",
+   "note": "Decision day (meeting April 27-28, tentative)"
   }
  ],
  "unavailable": [
@@ -29,5 +34,5 @@
   "retail_sales"
  ],
  "warnings": [],
- "as_of": "2026-12-28"
+ "as_of": "2026-12-29"
 }
