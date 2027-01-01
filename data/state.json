@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-31",
+ "as_of": "2027-01-01",
  "overall": {
-  "score": 56.5,
+  "score": 56.6,
   "band": "Normal"
  },
  "categories": {
@@ -21,7 +21,7 @@
   "curve_10y2y": "amber",
   "curve_10y3m": "amber",
   "real_yield_10y": "red",
-  "term_premium": "green",
+  "term_premium": null,
   "fed_balance_sheet": "green",
   "move_index": "amber",
   "cpi_yoy": "amber",
@@ -50,7 +50,7 @@
   "breadth_rsp_spy": "green",
   "spx_vs_200dma": "amber",
   "spx_drawdown": "amber",
-  "dollar_yoy": "amber",
+  "dollar_yoy": "red",
   "copper_gold": "green",
   "gold_yoy": "green",
   "epu_daily": "red",

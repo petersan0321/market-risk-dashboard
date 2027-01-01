@@ -54,5 +54,19 @@
   "source": "New York Times",
   "date": "2026-12-31",
   "topic": "fed_rates"
+ },
+ {
+  "title": "Trump hikes Canada auto tariffs to 35%",
+  "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+  "source": "CNBC",
+  "date": "2026-12-31",
+  "topic": "trade_tariffs"
+ },
+ {
+  "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+  "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+  "source": "CNBC",
+  "date": "2026-12-31",
+  "topic": "geopolitics"
  }
 ]

@@ -36,9 +36,23 @@
    "treasury_auction"
   ],
   "warnings": [],
-  "as_of": "2026-12-31"
+  "as_of": "2027-01-01"
  },
  "news": [
+  {
+   "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+   "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+   "source": "CNBC",
+   "date": "2027-01-01",
+   "topic": "geopolitics"
+  },
+  {
+   "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2027-01-01",
+   "topic": "banking_credit"
+  },
   {
    "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
    "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
@@ -94,6 +108,20 @@
    "source": "New York Times",
    "date": "2026-12-31",
    "topic": "fed_rates"
+  },
+  {
+   "title": "Trump hikes Canada auto tariffs to 35%",
+   "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+   "source": "CNBC",
+   "date": "2026-12-31",
+   "topic": "trade_tariffs"
+  },
+  {
+   "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+   "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+   "source": "CNBC",
+   "date": "2026-12-31",
+   "topic": "geopolitics"
   },
   {
    "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
@@ -164,27 +192,6 @@
    "source": "New York Times",
    "date": "2026-12-30",
    "topic": "fed_rates"
-  },
-  {
-   "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-   "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-   "source": "CNBC",
-   "date": "2026-12-29",
-   "topic": "elections_politics"
-  },
-  {
-   "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-   "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
-   "source": "CNBC",
-   "date": "2026-12-29",
-   "topic": "geopolitics"
-  },
-  {
-   "title": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement",
-   "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-29",
-   "topic": "elections_politics"
   }
  ],
  "cycle": [
@@ -194,19 +201,19 @@
    "years": 19,
    "stocks_median": 0.09061946902654872,
    "stocks_down_years": 7,
-   "bonds_median": 0.03057327931285625,
+   "bonds_median": 0.03057330337711628,
    "bond_years": 16,
    "current": false
   },
   {
    "phase": 2,
    "name": "Midterm year",
-   "years": 19,
-   "stocks_median": 0.010620399579390094,
+   "years": 20,
+   "stocks_median": 0.03599531409836498,
    "stocks_down_years": 8,
-   "bonds_median": 0.059986515026019704,
-   "bond_years": 15,
-   "current": true
+   "bonds_median": 0.05605905490054286,
+   "bond_years": 16,
+   "current": false
   },
   {
    "phase": 3,
@@ -216,7 +223,7 @@
    "stocks_down_years": 2,
    "bonds_median": 0.03560599262750086,
    "bond_years": 16,
-   "current": false
+   "current": true
   },
   {
    "phase": 0,
@@ -224,7 +231,7 @@
    "years": 19,
    "stocks_median": 0.11779554059739161,
    "stocks_down_years": 3,
-   "bonds_median": 0.03821376220482864,
+   "bonds_median": 0.03821482894901074,
    "bond_years": 16,
    "current": false
   }
