@@ -36,9 +36,30 @@
    "treasury_auction"
   ],
   "warnings": [],
-  "as_of": "2027-01-01"
+  "as_of": "2027-01-02"
  },
  "news": [
+  {
+   "title": "Iran war will continue until U.S. has \u2018total victory,\u2019 Trump says",
+   "url": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html",
+   "source": "CNBC",
+   "date": "2027-01-02",
+   "topic": "geopolitics"
+  },
+  {
+   "title": "Oil briefly touches $100 in weekend trading as Iran threatens Gulf oil terminals",
+   "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2027-01-02",
+   "topic": "energy"
+  },
+  {
+   "title": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement",
+   "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2027-01-02",
+   "topic": "elections_politics"
+  },
   {
    "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
    "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
@@ -52,6 +73,13 @@
    "source": "MarketWatch",
    "date": "2027-01-01",
    "topic": "banking_credit"
+  },
+  {
+   "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+   "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+   "source": "CNBC",
+   "date": "2027-01-01",
+   "topic": "geopolitics"
   },
   {
    "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
@@ -122,76 +150,6 @@
    "source": "CNBC",
    "date": "2026-12-31",
    "topic": "geopolitics"
-  },
-  {
-   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-   "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-   "source": "CNBC",
-   "date": "2026-12-30",
-   "topic": "fed_rates"
-  },
-  {
-   "title": "Prediction market traders are split on rate outlook for 2027",
-   "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
-   "source": "CNBC",
-   "date": "2026-12-30",
-   "topic": "earnings"
-  },
-  {
-   "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
-   "url": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
-   "source": "CNBC",
-   "date": "2026-12-30",
-   "topic": "energy"
-  },
-  {
-   "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
-   "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "source": "CNBC",
-   "date": "2026-12-30",
-   "topic": "fed_rates"
-  },
-  {
-   "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-   "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-   "source": "CNBC",
-   "date": "2026-12-30",
-   "topic": "banking_credit"
-  },
-  {
-   "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
-   "url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-30",
-   "topic": "earnings"
-  },
-  {
-   "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight \u2018stalled\u2019",
-   "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-30",
-   "topic": "fed_rates"
-  },
-  {
-   "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here\u2019s how stocks have typically performed.",
-   "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-30",
-   "topic": "fed_rates"
-  },
-  {
-   "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-30",
-   "topic": "banking_credit"
-  },
-  {
-   "title": "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
-   "url": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
-   "source": "New York Times",
-   "date": "2026-12-30",
-   "topic": "fed_rates"
   }
  ],
  "cycle": [
@@ -201,7 +159,7 @@
    "years": 19,
    "stocks_median": 0.09061946902654872,
    "stocks_down_years": 7,
-   "bonds_median": 0.03057330337711628,
+   "bonds_median": 0.030574113816878024,
    "bond_years": 16,
    "current": false
   },
@@ -211,7 +169,7 @@
    "years": 20,
    "stocks_median": 0.03599531409836498,
    "stocks_down_years": 8,
-   "bonds_median": 0.05605905490054286,
+   "bonds_median": 0.05605905490054364,
    "bond_years": 16,
    "current": false
   },
@@ -231,7 +189,7 @@
    "years": 19,
    "stocks_median": 0.11779554059739161,
    "stocks_down_years": 3,
-   "bonds_median": 0.03821482894901074,
+   "bonds_median": 0.03821273434996064,
    "bond_years": 16,
    "current": false
   }
